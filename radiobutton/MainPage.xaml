@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="radiobutton.MainPage">
+
+    <ScrollView>
+        <Grid>
+        <VerticalStackLayout>
+            <Label Text="Imie:"></Label>
+            <Entry x:Name="imieEntry" Placeholder="Wpisz imie"></Entry>
+            <Label Text="Ilosc zamawianych Napojow"></Label>
+            <Entry x:Name="iloscEntry" Placeholder="Wpisz liczbe zamawianych napojow"></Entry>
+            <Label Text="Napoje"></Label>
+            <RadioButton x:Name="kawaradio" Content="Kawa - 10zl" Value="Kawa" GroupName="napoj"></RadioButton>
+            <RadioButton x:Name="herbataradio" Content="Herbata - 7zl" Value="Herbata" GroupName="napoj"></RadioButton>
+            <RadioButton x:Name="czekoladadio" Content="Goraca Czekolada - 12zl" Value="Goraca Czekolada" GroupName="napoj"></RadioButton>
+            <Label Text="Wielkość Napoju"></Label>
+            <RadioButton Content="Mały - 0 zł doplaty" Value="Maly" GroupName="rozmiar"></RadioButton>
+            <RadioButton Content="Średni - 3 zł dopłaty" Value="Sredni" GroupName="rozmiar"></RadioButton>
+            <RadioButton Content="Duży - 5zł dopłaty" Value="Duzy" GroupName="rozmiar"></RadioButton>
+            <Label Text="Dodatki"></Label>
+                <HorizontalStackLayout>
+                    <CheckBox x:Name="mlekoCheck"></CheckBox>
+                    <Label Text="Mleko roślinne – 2 zł" VerticalOptions="Center"></Label>
+                </HorizontalStackLayout>
+                <HorizontalStackLayout>
+                    <CheckBox x:Name="syropCheck"></CheckBox>
+                    <Label Text="Syrop smakowy – 2,50 zł" VerticalOptions="Center"></Label>
+                </HorizontalStackLayout>
+                <HorizontalStackLayout>
+                    <CheckBox x:Name="espressoCheck"></CheckBox>
+                    <Label Text="Dodatkowa porcja espresso – 3 zł " VerticalOptions="Center"></Label>
+                </HorizontalStackLayout>
+                <HorizontalStackLayout>
+                    <CheckBox x:Name="smietanaCheck"></CheckBox>
+                    <Label Text="Bita śmietana – 2 zł" VerticalOptions="Center"></Label>
+                </HorizontalStackLayout>
+
+
+
+
+                <HorizontalStackLayout Spacing="20">
+                <Button x:Name="zamowbtn"   Text="Oblicz zamówienie" Margin="10"></Button>
+            <Button x:Name="wyczyscbtn" Text="Wyczyść formularz" Margin="10" ></Button>
+                </HorizontalStackLayout>
+                <Label x:Name="wynikiLbl"></Label>
+            </VerticalStackLayout>
+        </Grid>
+    </ScrollView>
+
+</ContentPage>
