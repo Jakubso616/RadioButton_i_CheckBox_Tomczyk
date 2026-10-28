@@ -13,11 +13,11 @@
             <Label Text="Napoje"></Label>
             <RadioButton x:Name="kawaradio" Content="Kawa - 10zl" Value="Kawa" GroupName="napoj"></RadioButton>
             <RadioButton x:Name="herbataradio" Content="Herbata - 7zl" Value="Herbata" GroupName="napoj"></RadioButton>
-            <RadioButton x:Name="czekoladadio" Content="Goraca Czekolada - 12zl" Value="Goraca Czekolada" GroupName="napoj"></RadioButton>
+            <RadioButton x:Name="czekoladaradio" Content="Goraca Czekolada - 12zl" Value="Goraca Czekolada" GroupName="napoj"></RadioButton>
             <Label Text="Wielkość Napoju"></Label>
-            <RadioButton Content="Mały - 0 zł doplaty" Value="Maly" GroupName="rozmiar"></RadioButton>
-            <RadioButton Content="Średni - 3 zł dopłaty" Value="Sredni" GroupName="rozmiar"></RadioButton>
-            <RadioButton Content="Duży - 5zł dopłaty" Value="Duzy" GroupName="rozmiar"></RadioButton>
+            <RadioButton x:Name="maly" Content="Mały - 0 zł doplaty" Value="Maly" GroupName="rozmiar"></RadioButton>
+            <RadioButton x:Name="sredni" Content="Średni - 3 zł dopłaty" Value="Sredni" GroupName="rozmiar"></RadioButton>
+            <RadioButton x:Name="duzy" Content="Duży - 5zł dopłaty" Value="Duzy" GroupName="rozmiar"></RadioButton>
             <Label Text="Dodatki"></Label>
                 <HorizontalStackLayout>
                     <CheckBox x:Name="mlekoCheck"></CheckBox>
@@ -40,10 +40,11 @@
 
 
                 <HorizontalStackLayout Spacing="20">
-                <Button x:Name="zamowbtn"   Text="Oblicz zamówienie" Margin="10"></Button>
+                <Button x:Name="zamowbtn" Clicked="zamowbtn_Clicked"   Text="Oblicz zamówienie" Margin="10"></Button>
             <Button x:Name="wyczyscbtn" Text="Wyczyść formularz" Margin="10" ></Button>
                 </HorizontalStackLayout>
-                <Label x:Name="wynikiLbl"></Label>
+                <Label x:Name="wynikiLbl" Margin="0,0,30,0"></Label>
+                <Label x:Name="rabatlbl"></Label>
             </VerticalStackLayout>
         </Grid>
     </ScrollView>
